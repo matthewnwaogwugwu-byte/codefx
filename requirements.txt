@@ -1,0 +1,6 @@
+
+Flask
+transformers
+torch
+gunicorn
+flask-cors

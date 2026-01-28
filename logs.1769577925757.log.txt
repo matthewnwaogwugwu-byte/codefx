@@ -1,0 +1,12 @@
+2026-01-28T05:19:25.000000000Z [inf]  Starting Container
+2026-01-28T05:19:26.134074263Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:26.451298614Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:27.615443553Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:29.670208035Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:30.452649878Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:32.129016964Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:33.096828127Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:34.589704251Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:36.254560365Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:37.381733601Z [err]  /bin/bash: line 1: gunicorn: command not found
+2026-01-28T05:19:39.307786124Z [err]  /bin/bash: line 1: gunicorn: command not found
